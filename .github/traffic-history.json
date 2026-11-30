@@ -1032,5 +1032,27 @@
       "count": 18,
       "uniques": 11
     }
+  },
+  {
+    "date": "2026-11-28",
+    "views": {
+      "count": 0,
+      "uniques": 0
+    },
+    "clones": {
+      "count": 20,
+      "uniques": 13
+    }
+  },
+  {
+    "date": "2026-11-29",
+    "views": {
+      "count": 1,
+      "uniques": 1
+    },
+    "clones": {
+      "count": 4,
+      "uniques": 4
+    }
   }
 ]
