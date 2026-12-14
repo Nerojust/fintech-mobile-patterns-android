@@ -1186,5 +1186,27 @@
       "count": 18,
       "uniques": 12
     }
+  },
+  {
+    "date": "2026-12-12",
+    "views": {
+      "count": 0,
+      "uniques": 0
+    },
+    "clones": {
+      "count": 5,
+      "uniques": 5
+    }
+  },
+  {
+    "date": "2026-12-13",
+    "views": {
+      "count": 0,
+      "uniques": 0
+    },
+    "clones": {
+      "count": 5,
+      "uniques": 5
+    }
   }
 ]
